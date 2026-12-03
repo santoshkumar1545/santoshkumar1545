@@ -18,7 +18,7 @@
 
 ### 👨‍💻 About Me:
 - 🎓 B.Tech CSE Student (2023–2027)  
-- 📊 CGPA: 7.59  
+- 📊 CGPA: 7.54  
 - 💡 Interested in Data Engineering & Backend Development  
 - 🧠 Strong in Problem Solving & Databases  
 - 🎯 Goal: Become a highly skilled Data Engineer  
